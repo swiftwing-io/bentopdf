@@ -18,3 +18,4 @@ The `swiftwing-fork` branch contains the following changes:
 - Fork-specific README created at [Swiftwing_README.md](./Swiftwing_README.md)
 - Symlink created from `README.md` to `Swiftwing_README.md` so it shows by default in Github's web UI
 - Create dev environment files (`flake.nix`, `flake.lock`, `pnpm-lock.yaml`)
+- Remove non-`en` and -`es` languages

@@ -24,32 +24,7 @@ function engineVersion(): string {
   }
 }
 
-const SUPPORTED_LANGUAGES = [
-  'en',
-  'ar',
-  'be',
-  'da',
-  'ru',
-  'de',
-  'es',
-  'fr',
-  'id',
-  'it',
-  'nl',
-  'pt',
-  'pl',
-  'sv',
-  'tr',
-  'vi',
-  'zh',
-  'zh-TW',
-  'ko',
-  'ja',
-  'uk',
-  'sk',
-  'ca',
-  'fa',
-] as const;
+const SUPPORTED_LANGUAGES = ['en', 'es'] as const;
 const LANG_REGEX = new RegExp(
   `^/(${SUPPORTED_LANGUAGES.join('|')})(?:/(.*))?$`
 );

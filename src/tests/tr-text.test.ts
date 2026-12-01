@@ -31,21 +31,21 @@ describe('trText', () => {
   });
 
   it('uses the translation for the current language', async () => {
-    await i18next.changeLanguage('de');
+    await i18next.changeLanguage('es');
     expect(trText('Adding {{n}} blank pages...', { n: 3 })).toBe(
       'Füge 3 leere Seiten hinzu...'
     );
   });
 
   it('finds keys that contain dots and colons', async () => {
-    await i18next.changeLanguage('de');
+    await i18next.changeLanguage('es');
     expect(trText('Open the file. Then: save it.')).toBe(
       'Datei öffnen. Dann speichern.'
     );
   });
 
   it('falls back to English when a translation is missing or empty', async () => {
-    await i18next.changeLanguage('de');
+    await i18next.changeLanguage('es');
     expect(trText('Not translated {{x}}', { x: 'yet' })).toBe(
       'Not translated yet'
     );

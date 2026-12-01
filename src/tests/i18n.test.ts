@@ -131,15 +131,15 @@ describe('changeLanguage', () => {
 
   it('moves to the same page in the chosen language and remembers it', () => {
     at('/merge-pdf', '?a=1', '#faq');
-    changeLanguage('de');
-    expect(target).toBe('/de/merge-pdf?a=1#faq');
+    changeLanguage('es');
+    expect(target).toBe('/es/merge-pdf?a=1#faq');
     expect(localStorage.getItem(LANGUAGE_CHOICE_KEY)).toBe('de');
   });
 
   it('swaps one language for another and drops the prefix for English', () => {
     at('/de/merge-pdf');
-    changeLanguage('fr');
-    expect(target).toBe('/fr/merge-pdf');
+    changeLanguage('es');
+    expect(target).toBe('/es/merge-pdf');
     at('/fr/merge-pdf');
     changeLanguage('en');
     expect(target).toBe('/merge-pdf');
@@ -148,9 +148,9 @@ describe('changeLanguage', () => {
 
   it('handles the home page and zh-TW', () => {
     at('/');
-    changeLanguage('zh-TW');
-    expect(target).toBe('/zh-TW');
-    at('/zh-TW/');
+    changeLanguage('es');
+    expect(target).toBe('/es');
+    at('/es/');
     changeLanguage('en');
     expect(target).toBe('/');
   });
@@ -158,14 +158,14 @@ describe('changeLanguage', () => {
   it('keeps a base path', () => {
     vi.stubEnv('BASE_URL', '/pdf/');
     at('/pdf/de/merge-pdf');
-    changeLanguage('ja');
-    expect(target).toBe('/pdf/ja/merge-pdf');
+    changeLanguage('es');
+    expect(target).toBe('/pdf/es/merge-pdf');
   });
 
   it('swaps the Polish prefix instead of nesting it', () => {
     at('/pl/merge-pdf');
-    changeLanguage('de');
-    expect(target).toBe('/de/merge-pdf');
+    changeLanguage('es');
+    expect(target).toBe('/es/merge-pdf');
     at('/pl/');
     changeLanguage('en');
     expect(target).toBe('/');
