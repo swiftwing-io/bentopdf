@@ -19,3 +19,10 @@ The `swiftwing-fork` branch contains the following changes:
 - Symlink created from `README.md` to `Swiftwing_README.md` so it shows by default in Github's web UI
 - Create dev environment files (`flake.nix`, `flake.lock`, `pnpm-lock.yaml`)
 - Remove non-`en` and -`es` languages
+
+# Build and deploy
+
+```bash
+SIMPLE_MODE=true BASE_URL=/tools/bentopdf  pnpm run build
+rclone -v --no-update-modtime sync ./dist/ <rclone-reference>:<bucket-name>/<folder-path>
+```
