@@ -17,3 +17,4 @@ The `swiftwing-fork` branch contains the following changes:
 - Original `README.md` moved to [Bento_README.md](./Bento_README.md)
 - Fork-specific README created at [Swiftwing_README.md](./Swiftwing_README.md)
 - Symlink created from `README.md` to `Swiftwing_README.md` so it shows by default in Github's web UI
+- Create dev environment files (`flake.nix`, `flake.lock`, `pnpm-lock.yaml`)

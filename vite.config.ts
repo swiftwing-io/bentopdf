@@ -782,7 +782,7 @@ export default defineConfig(({ command }) => {
         },
       },
       watch: {
-        ignored: ['!**/node_modules/bentopdf-pdfium/**'],
+        ignored: ['!**/node_modules/bentopdf-pdfium/**', '**/.direnv/**'],
       },
       headers: {
         'Cross-Origin-Opener-Policy': 'same-origin',
