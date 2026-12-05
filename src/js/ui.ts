@@ -32,7 +32,6 @@ export const dom = {
   heroSection: document.getElementById('hero-section'),
   featuresSection: document.getElementById('features-section'),
   toolsHeader: document.getElementById('tools-header'),
-  dividers: document.querySelectorAll('.section-divider'),
   hideSections: document.querySelectorAll('.hide-section'),
   shortcutsModal: document.getElementById('shortcuts-modal'),
   closeShortcutsModalBtn: document.getElementById('close-shortcuts-modal'),
@@ -143,10 +142,6 @@ export const switchView = (view: string) => {
     dom.heroSection.classList.remove('hidden');
     dom.featuresSection.classList.remove('hidden');
     dom.toolsHeader.classList.remove('hidden');
-    // show dividers
-    dom.dividers.forEach((divider) => {
-      divider.classList.remove('hidden');
-    });
     // show hideSections
     dom.hideSections.forEach((section) => {
       section.classList.remove('hidden');
@@ -159,9 +154,6 @@ export const switchView = (view: string) => {
     dom.featuresSection.classList.add('hidden');
     dom.heroSection.classList.add('hidden');
     dom.toolsHeader.classList.add('hidden');
-    dom.dividers.forEach((divider) => {
-      divider.classList.add('hidden');
-    });
     dom.hideSections.forEach((section) => {
       section.classList.add('hidden');
     });

@@ -104,11 +104,6 @@ const init = async () => {
         usedBySection.style.display = 'none';
       }
 
-      const sectionDividers = document.querySelectorAll('.section-divider');
-      sectionDividers.forEach((divider) => {
-        (divider as HTMLElement).style.display = 'none';
-      });
-
       const brandName = __BRAND_NAME__ || 'BentoPDF';
       document.title = trText('{{brandName}} - {{title}}', {
         brandName,

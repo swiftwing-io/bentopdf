@@ -565,17 +565,6 @@ footer a {
   color: #8d8d89;
 }
 
-.section-divider {
-  height: 1px;
-  background: linear-gradient(to right, transparent, #6366f1, transparent);
-  /* Fades from transparent to indigo and back */
-  margin: 2rem auto;
-  /* my-16 */
-  max-width: 42rem;
-  /* max-w-xl */
-  opacity: 0.5;
-}
-
 .btn-gradient {
   display: inline-block;
   padding: 0.75rem 2rem;
