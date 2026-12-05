@@ -23,6 +23,7 @@ The `swiftwing-fork` branch contains the following changes:
 - Don't generate blog posts (remove calls to `generate_blog.mjs` from `package.json`)
 - Allow unescaped HTML in footer contents
 - Remove BentoPDF logo from `public/` folder to avoid confusion
+- Remove unlinked marketing pages in 'simple' mode
 
 # Build and deploy
 
