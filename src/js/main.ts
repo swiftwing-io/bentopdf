@@ -91,11 +91,6 @@ const init = async () => {
         (githubLink as HTMLElement).style.display = 'none';
       }
 
-      const supportSection = document.getElementById('support-section');
-      if (supportSection) {
-        supportSection.style.display = 'none';
-      }
-
       // Hide "Used by companies" section
       const usedBySection = document.querySelector(
         '.hide-section'
