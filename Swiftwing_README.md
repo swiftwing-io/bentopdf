@@ -21,6 +21,7 @@ The `swiftwing-fork` branch contains the following changes:
 - Remove non-`en` and -`es` languages
 - Update styling to match the rest of https://swiftwing.io
 - Don't generate blog posts (remove calls to `generate_blog.mjs` from `package.json`)
+- Allow unescaped HTML in footer contents
 
 # Build and deploy
 
