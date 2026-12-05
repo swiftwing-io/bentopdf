@@ -24,6 +24,7 @@ The `swiftwing-fork` branch contains the following changes:
 # Build and deploy
 
 ```bash
-SIMPLE_MODE=true BASE_URL=/tools/bentopdf  pnpm run build
+# Requires pnpm >= v12.16.0
+pnpm --env-file .env.swiftwing run build
 rclone -v --no-update-modtime sync ./dist/ <rclone-reference>:<bucket-name>/<folder-path>
 ```

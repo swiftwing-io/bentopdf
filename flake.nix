@@ -13,13 +13,25 @@
       system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
+        pnpm = pkgs.stdenv.mkDerivation rec {
+          pname = "pnpm";
+          version = "12.16.0";
+          src = pkgs.fetchurl {
+            url = "https://registry.npmjs.org/@pnpm/exe.linux-x64-musl/-/exe.linux-x64-musl-${version}.tgz";
+            hash = "sha256-QN7vgO899YHsINVO/UWFfnfp96QzS/rLzDtAECOlN+Y=";
+          };
+          dontStrip = true;
+          installPhase = "install -Dm755 pnpm $out/bin/pnpm";
+        };
       in
       {
         devShells.default = pkgs.mkShell {
-          packages = with pkgs; [
-            nodejs_24
-            pnpm_12
-            rclone
+          packages = [
+            pkgs.nodejs_24
+            pkgs.rclone
+            # Fetched from npm registry, not from nixpkgs
+            # Revert once nixpkgs has pnpm >= v12.16.0
+            pnpm
           ];
         };
       }
