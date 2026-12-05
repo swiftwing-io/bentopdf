@@ -84,12 +84,12 @@ const init = async () => {
 
   if (__SIMPLE_MODE__) {
     const hideBrandingSections = () => {
-      const githubLink = document.querySelector(
-        'a[href*="github.com/alam00000/bentopdf"]'
-      );
-      if (githubLink) {
-        (githubLink as HTMLElement).style.display = 'none';
-      }
+      // const githubLink = document.querySelector(
+      //   'a[href*="github.com/alam00000/bentopdf"]'
+      // );
+      // if (githubLink) {
+      //   (githubLink as HTMLElement).style.display = 'none';
+      // }
 
       // Hide "Used by companies" section
       const usedBySection = document.querySelector(
