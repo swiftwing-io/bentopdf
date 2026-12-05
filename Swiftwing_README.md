@@ -20,6 +20,7 @@ The `swiftwing-fork` branch contains the following changes:
 - Create dev environment files (`flake.nix`, `flake.lock`, `pnpm-lock.yaml`)
 - Remove non-`en` and -`es` languages
 - Update styling to match the rest of https://swiftwing.io
+- Don't generate blog posts (remove calls to `generate_blog.mjs` from `package.json`)
 
 # Build and deploy
 
