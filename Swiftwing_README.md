@@ -22,6 +22,7 @@ The `swiftwing-fork` branch contains the following changes:
 - Update styling to match the rest of https://swiftwing.io
 - Don't generate blog posts (remove calls to `generate_blog.mjs` from `package.json`)
 - Allow unescaped HTML in footer contents
+- Remove BentoPDF logo from `public/` folder to avoid confusion
 
 # Build and deploy
 
@@ -30,3 +31,9 @@ The `swiftwing-fork` branch contains the following changes:
 pnpm --env-file .env.swiftwing run build
 rclone -v --no-update-modtime sync ./dist/ <rclone-reference>:<bucket-name>/<folder-path>
 ```
+
+# Trademarks
+
+All third party product names and trademarks are the property of their respective owners. Their use does not imply affiliation with or endorsement by those owners.
+
+"BentoPDF" is the name of the upstream project and is used here only to credit it.
